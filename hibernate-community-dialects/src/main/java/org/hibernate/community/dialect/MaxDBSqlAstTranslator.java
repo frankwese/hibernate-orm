@@ -32,7 +32,7 @@ public class MaxDBSqlAstTranslator<T extends JdbcOperation> extends AbstractSqlA
 
 	@Override
 	public void visitOffsetFetchClause(QueryPart queryPart) {
-		renderLimitOffsetClause( queryPart );
+		renderCombinedLimitClause(queryPart);
 	}
 
 	@Override
